@@ -1,0 +1,12 @@
+package com.sravan;
+
+public class Ravan {
+	static int schollNo = 12;
+	static String schollName = "oghs";
+
+	public static void main(String[] args) {
+		System.out.println(schollNo);
+		System.out.println(schollName);
+	}
+
+}
